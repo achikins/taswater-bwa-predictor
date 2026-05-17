@@ -1,0 +1,67 @@
+rank,feature_name,importance_score,importance_pct,feature_group,cumulative_pct,top_20_flag
+1,rainfall_90day_mm,0.0,0.0,Weather,0.0,1
+2,extreme_rain_flag,0.0,0.0,Weather,0.0,1
+3,heavy_rain_flag,0.0,0.0,Weather,0.0,1
+4,consecutive_dry_days,0.0,0.0,Weather,0.0,1
+5,temp_range_c,0.0,0.0,Weather,0.0,1
+6,heat_stress_flag,0.0,0.0,Weather,0.0,1
+7,evap_7day_mm,0.0,0.0,Weather,0.0,1
+8,radiation_7day,0.0,0.0,Weather,0.0,1
+9,vapour_pressure_deficit,0.0,0.0,Weather,0.0,1
+10,flow_7day_avg,0.0,0.0,River/Catchment,0.0,1
+11,flow_30day_avg,0.0,0.0,River/Catchment,0.0,1
+12,flow_change_pct,0.0,0.0,River/Catchment,0.0,1
+13,flow_percentile,0.0,0.0,River/Catchment,0.0,1
+14,high_flow_flag,0.0,0.0,River/Catchment,0.0,1
+15,low_flow_flag,0.0,0.0,River/Catchment,0.0,1
+16,days_since_high_flow,0.0,0.0,River/Catchment,0.0,1
+17,turbidity_7day_avg,0.0,0.0,River/Catchment,0.0,1
+18,turbidity_spike_flag,0.0,0.0,River/Catchment,0.0,1
+19,turbidity_change,0.0,0.0,River/Catchment,0.0,1
+20,days_since_turbidity_spike,0.0,0.0,River/Catchment,0.0,1
+21,chlorine_7day_avg,0.0,0.0,Water Quality,0.0,0
+22,chlorine_below_02,0.0,0.0,Water Quality,0.0,0
+23,chlorine_below_03,0.0,0.0,Water Quality,0.0,0
+24,chlorine_trend,0.0,0.0,Water Quality,0.0,0
+25,ph_deviation,0.0,0.0,Water Quality,0.0,0
+26,ph_out_of_range,0.0,0.0,Water Quality,0.0,0
+27,ecoli_detected,0.0,0.0,Water Quality,0.0,0
+28,ecoli_30day_count,0.0,0.0,Water Quality,0.0,0
+29,compliance_7day,0.0,0.0,Water Quality,0.0,0
+30,days_since_ecoli,0.0,0.0,Water Quality,0.0,0
+31,turbidity_x_rain,0.0,0.0,River/Catchment,0.0,0
+32,chlorine_x_flow,0.0,0.0,Interaction,0.0,0
+33,age_x_surface,0.0,0.0,Interaction,0.0,0
+34,infra_risk_score,0.0,0.0,Interaction,0.0,0
+35,treatment_strength,0.0,0.0,Interaction,0.0,0
+36,remote_flag,0.0,0.0,Interaction,0.0,0
+37,island_flag,0.0,0.0,Interaction,0.0,0
+38,chlorine_turbidity_ratio,0.0,0.0,Interaction,0.0,0
+39,rain_turbidity_lag3,0.0,0.0,Lag,0.0,0
+40,flow_turbidity_interaction,0.0,0.0,River/Catchment,0.0,0
+41,rainfall_mm_lag1,0.0,0.0,Lag,0.0,0
+42,turbidity_ntu_lag1,0.0,0.0,Lag,0.0,0
+43,chlorine_residual_mg_l_lag1,0.0,0.0,Lag,0.0,0
+44,ecoli_detected_lag1,0.0,0.0,Lag,0.0,0
+45,river_flow_ml_day_lag1,0.0,0.0,Lag,0.0,0
+46,rainfall_mm_lag3,0.0,0.0,Lag,0.0,0
+47,turbidity_ntu_lag3,0.0,0.0,Lag,0.0,0
+48,chlorine_residual_mg_l_lag3,0.0,0.0,Lag,0.0,0
+49,rainfall_7day_mm_lag3,0.0,0.0,Lag,0.0,0
+50,rainfall_mm_lag7,0.0,0.0,Lag,0.0,0
+51,turbidity_ntu_lag7,0.0,0.0,Lag,0.0,0
+52,chlorine_residual_mg_l_lag7,0.0,0.0,Lag,0.0,0
+53,river_flow_ml_day_lag7,0.0,0.0,Lag,0.0,0
+54,turbidity_spike_flag_lag7,0.0,0.0,Lag,0.0,0
+55,ecoli_detected_lag7,0.0,0.0,Lag,0.0,0
+56,bwa_next_7d_lag7,0.0,0.0,Lag,0.0,0
+57,week_of_year,0.0,0.0,Temporal,0.0,0
+58,quarter,0.0,0.0,Temporal,0.0,0
+59,month_sin,0.0,0.0,Temporal,0.0,0
+60,month_cos,0.0,0.0,Temporal,0.0,0
+61,day_of_year_sin,0.0,0.0,Temporal,0.0,0
+62,day_of_year_cos,0.0,0.0,Temporal,0.0,0
+63,year_index,0.0,0.0,Temporal,0.0,0
+64,population,0.0,0.0,System,0.0,0
+65,system_age_years,0.0,0.0,System,0.0,0
+66,infra_score,0.0,0.0,System,0.0,0

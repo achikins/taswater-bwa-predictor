@@ -1,0 +1,25 @@
+# Large data files — not needed by the Streamlit app
+data/raw/
+data/features/
+data/processed/
+
+# Large model files — not needed at runtime
+models/xgboost_model.pkl
+models/scaler.pkl
+models/optuna_study.pkl
+
+# Python artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets and local config
+.env
+
+# Notebooks — not deployed
+notebooks/
+
+# Brainstorming session files
+.superpowers/

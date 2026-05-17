@@ -1,0 +1,266 @@
+[
+  {
+    "feature": "rainfall_90day_mm",
+    "importance": 0.0
+  },
+  {
+    "feature": "extreme_rain_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "heavy_rain_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "consecutive_dry_days",
+    "importance": 0.0
+  },
+  {
+    "feature": "temp_range_c",
+    "importance": 0.0
+  },
+  {
+    "feature": "heat_stress_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "evap_7day_mm",
+    "importance": 0.0
+  },
+  {
+    "feature": "radiation_7day",
+    "importance": 0.0
+  },
+  {
+    "feature": "vapour_pressure_deficit",
+    "importance": 0.0
+  },
+  {
+    "feature": "flow_7day_avg",
+    "importance": 0.0
+  },
+  {
+    "feature": "flow_30day_avg",
+    "importance": 0.0
+  },
+  {
+    "feature": "flow_change_pct",
+    "importance": 0.0
+  },
+  {
+    "feature": "flow_percentile",
+    "importance": 0.0
+  },
+  {
+    "feature": "high_flow_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "low_flow_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "days_since_high_flow",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_7day_avg",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_spike_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_change",
+    "importance": 0.0
+  },
+  {
+    "feature": "days_since_turbidity_spike",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_7day_avg",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_below_02",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_below_03",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_trend",
+    "importance": 0.0
+  },
+  {
+    "feature": "ph_deviation",
+    "importance": 0.0
+  },
+  {
+    "feature": "ph_out_of_range",
+    "importance": 0.0
+  },
+  {
+    "feature": "ecoli_detected",
+    "importance": 0.0
+  },
+  {
+    "feature": "ecoli_30day_count",
+    "importance": 0.0
+  },
+  {
+    "feature": "compliance_7day",
+    "importance": 0.0
+  },
+  {
+    "feature": "days_since_ecoli",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_x_rain",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_x_flow",
+    "importance": 0.0
+  },
+  {
+    "feature": "age_x_surface",
+    "importance": 0.0
+  },
+  {
+    "feature": "infra_risk_score",
+    "importance": 0.0
+  },
+  {
+    "feature": "treatment_strength",
+    "importance": 0.0
+  },
+  {
+    "feature": "remote_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "island_flag",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_turbidity_ratio",
+    "importance": 0.0
+  },
+  {
+    "feature": "rain_turbidity_lag3",
+    "importance": 0.0
+  },
+  {
+    "feature": "flow_turbidity_interaction",
+    "importance": 0.0
+  },
+  {
+    "feature": "rainfall_mm_lag1",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_ntu_lag1",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_residual_mg_l_lag1",
+    "importance": 0.0
+  },
+  {
+    "feature": "ecoli_detected_lag1",
+    "importance": 0.0
+  },
+  {
+    "feature": "river_flow_ml_day_lag1",
+    "importance": 0.0
+  },
+  {
+    "feature": "rainfall_mm_lag3",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_ntu_lag3",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_residual_mg_l_lag3",
+    "importance": 0.0
+  },
+  {
+    "feature": "rainfall_7day_mm_lag3",
+    "importance": 0.0
+  },
+  {
+    "feature": "rainfall_mm_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_ntu_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "chlorine_residual_mg_l_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "river_flow_ml_day_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "turbidity_spike_flag_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "ecoli_detected_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "bwa_next_7d_lag7",
+    "importance": 0.0
+  },
+  {
+    "feature": "week_of_year",
+    "importance": 0.0
+  },
+  {
+    "feature": "quarter",
+    "importance": 0.0
+  },
+  {
+    "feature": "month_sin",
+    "importance": 0.0
+  },
+  {
+    "feature": "month_cos",
+    "importance": 0.0
+  },
+  {
+    "feature": "day_of_year_sin",
+    "importance": 0.0
+  },
+  {
+    "feature": "day_of_year_cos",
+    "importance": 0.0
+  },
+  {
+    "feature": "year_index",
+    "importance": 0.0
+  },
+  {
+    "feature": "population",
+    "importance": 0.0
+  },
+  {
+    "feature": "system_age_years",
+    "importance": 0.0
+  },
+  {
+    "feature": "infra_score",
+    "importance": 0.0
+  }
+]
